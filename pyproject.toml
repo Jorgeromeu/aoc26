@@ -10,6 +10,7 @@ dependencies = [
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+    "rerun-sdk>=0.45.0",
     "ruff>=0.17.6",
     "tqdm>=4.70.1",
 ]
