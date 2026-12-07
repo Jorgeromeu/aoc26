@@ -8,6 +8,7 @@ dependencies = [
     "aocd>=0.1",
     "einops>=0.8.2",
     "ipykernel>=7.4.0",
+    "manimgx>=0.1.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "rerun-sdk>=0.45.0",
