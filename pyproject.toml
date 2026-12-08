@@ -14,5 +14,6 @@ dependencies = [
     "rerun-sdk>=0.45.0",
     "ruff>=0.17.6",
     "scipy>=1.18.1",
+    "sympy>=1.14.0",
     "tqdm>=4.70.1",
 ]
